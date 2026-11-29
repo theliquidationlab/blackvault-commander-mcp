@@ -1,0 +1,19 @@
+{
+  "name": "blackvault-commander",
+  "version": "0.1.0",
+  "description": "Secure remote computer control through the owner's BlackVault Commander MCP account, with OAuth and local approvals.",
+  "author": {
+    "name": "Liquidity Labs Studio"
+  },
+  "homepage": "https://commander.liquiditylabsstudio.com/",
+  "repository": "https://github.com/theliquidationlab/blackvault-commander-mcp",
+  "keywords": [
+    "remote-desktop",
+    "computer-use",
+    "mcp",
+    "security",
+    "windows",
+    "linux"
+  ],
+  "mcpServers": "mcp.json"
+}
