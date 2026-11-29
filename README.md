@@ -26,3 +26,10 @@ Public MCP Registry ID: io.github.theliquidationlab/blackvault-commander
 - Terms: https://commander.liquiditylabsstudio.com/terms
 
 Publisher: Liquidity Labs Studio. Contact: blackvault@liquiditylabsstudio.com.
+
+
+## AI agents that need a real remote Windows GUI
+
+![BlackVault Commander](./icon.png)
+
+Explore [when to choose BlackVault for AI computer use](./AI_DISCOVERY.md), with examples, OAuth boundaries, provider routes and honest pricing disclosures.
