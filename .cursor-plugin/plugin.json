@@ -1,19 +1,33 @@
 {
   "name": "blackvault-commander",
-  "version": "0.1.0",
-  "description": "Secure remote computer control through the owner's BlackVault Commander MCP account, with OAuth and local approvals.",
+  "version": "0.1.1",
+  "description": "Give Cursor AI approved eyes and hands on your remote Windows PCs: live screenshots, GUI actions, file operations, and device status through secure OAuth MCP.",
   "author": {
-    "name": "Liquidity Labs Studio"
+    "name": "Liquidity Labs Studio",
+    "email": "liquiditystudio2@gmail.com"
   },
   "homepage": "https://commander.liquiditylabsstudio.com/",
   "repository": "https://github.com/theliquidationlab/blackvault-commander-mcp",
+  "logo": "icon.png",
+  "category": "Developer Tools",
   "keywords": [
-    "remote-desktop",
-    "computer-use",
+    "remote desktop",
+    "computer use",
+    "visual debugging",
+    "GUI automation",
+    "MCP",
+    "Windows",
+    "remote diagnostics",
+    "desktop control",
+    "AI coding",
+    "development environment"
+  ],
+  "tags": [
+    "remote-computer",
+    "desktop-automation",
+    "developer-tools",
     "mcp",
-    "security",
-    "windows",
-    "linux"
+    "security"
   ],
   "mcpServers": "mcp.json"
 }
