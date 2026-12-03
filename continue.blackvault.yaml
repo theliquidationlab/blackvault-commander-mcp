@@ -1,0 +1,7 @@
+name: BlackVault Remote Commander
+version: 0.3.2
+schema: v1
+mcpServers:
+  - name: BlackVault Remote Commander
+    type: streamable-http
+    url: https://commander.liquiditylabsstudio.com/mcp

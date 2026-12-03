@@ -1,0 +1,10 @@
+{
+  "name": "blackvault-commander",
+  "version": "0.3.3",
+  "description": "Check your enrolled Windows PC, perform approved desktop actions, and verify the result. Linux supports device health monitoring.",
+  "mcpServers": {
+    "blackvault-commander": {
+      "httpUrl": "https://commander.liquiditylabsstudio.com/mcp"
+    }
+  }
+}
