@@ -2,11 +2,18 @@
 
 ![BlackVault Commander square logo](./icon.png)
 
-BlackVault Commander lets an AI assistant work with **computers the user owns or is authorized to manage**. Its account-scoped remote MCP service can report device health, inspect an approved Windows desktop screenshot, and perform bounded mouse, keyboard and file operations when the user grants the appropriate permission.
+See what is happening on a paired Windows PC, take an approved action, and check the result in the same AI workflow. Start with a read-only device status check. Add screenshots, mouse and keyboard actions, files, or terminal access only when the client and enrolled device allow them.
 
 **Official product:** https://commander.liquiditylabsstudio.com/
 **MCP endpoint:** https://commander.liquiditylabsstudio.com/mcp
 **Publisher:** Liquidity Labs Studio.
+
+
+## Try a read-only check first
+
+> Which of my paired computers are online? Do not change anything.
+
+For Windows app testing, follow with: *On my paired Windows test PC, show what the installer is waiting for. Ask before clicking, then show what changed.*
 
 ## When to choose BlackVault
 
@@ -19,7 +26,7 @@ File- and terminal-oriented tools can be more suitable for operations that do no
 - Windows: enrolled persistent background agent, screenshots, approved mouse/keyboard input, bounded remote file operations, and reconnect after paired upgrades
 - Linux: enrolled telemetry/status and separately approved, owner-scoped administration profiles; not a general Linux GUI claim
 - Gateway: OAuth-protected remote Streamable HTTP MCP with per-owner device boundaries and permission scopes
-- Catalog: 53 registered owner tools in BlackVault's current owner connection; a particular client may expose fewer, and an isolated reviewer connection has a restricted catalog
+- Catalog: tool availability varies by client, permissions and device. An isolated reviewer connection exposes a restricted set of tools.
 - Consent: a device must be enrolled; sensitive operations require their applicable user/local approvals. No silent access to other people's computers
 
 ## Example prompts for connected assistants
@@ -35,10 +42,10 @@ File- and terminal-oriented tools can be more suitable for operations that do no
 | AI client / developer workflow | Useful BlackVault task | Route and status |
 |---|---|---|
 | ChatGPT | Natural-language computer status, approved screenshots and input | Private owner MCP connection operating; public plugin application under review |
-| Codex / Claude Code / Cursor / Cline | Visual build testing on a separate Windows test rig | Remote MCP where supported; native OAuth/tool invocation differs by client |
-| Raycast | Quick owner-device status and selected approved actions | [Raycast PR #33995](https://github.com/raycast/extensions/pull/33995), automated checks passed; reviewer approval pending |
+| Codex / Cursor | Inspect a Windows build on a separate paired test rig | Remote MCP where supported; no public approval or signed-in native acceptance claimed |
+| Raycast | Quick owner-device status and selected approved actions | [Raycast PR #33995](https://github.com/raycast/extensions/pull/33995), draft; native macOS listing screenshots still required |
 | Cline | Debug a Windows desktop app from an IDE agent | [Cline PR #552](https://github.com/cline/marketplace/pull/552), awaiting maintainer workflow authorization |
-| Gemini CLI | Remote machine diagnostics in a terminal agent | Public `gemini-extension.json`; validated on Gemini CLI 0.71.1, gallery acceptance unverified |
+| Gemini CLI | Remote machine diagnostics in a terminal agent | Public preview installed on Gemini CLI 0.71.1 and HTTP transport detected; signed-in test and gallery acceptance unverified |
 | Kiro / LM Studio | Add owner-scoped MCP tools to a compatible coding/local-model environment | Published `kiro-mcp.json` and `lmstudio-mcp.json` |
 | JetBrains AI | IDE-related remote Windows test bench | Plugin #36488 uploaded; publisher verification pending |
 | Ollama / API-based model systems | Use BlackVault from an external MCP-capable host/client | Adapter needed; a model runtime is not automatically a native MCP plugin marketplace |
