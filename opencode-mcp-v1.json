@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "blackvault-commander": {
+      "type": "remote",
+      "url": "https://commander.liquiditylabsstudio.com/mcp",
+      "enabled": true
+    }
+  }
+}
