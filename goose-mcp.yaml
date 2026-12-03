@@ -1,0 +1,12 @@
+extensions:
+  blackvault-commander:
+    type: streamable_http
+    name: blackvault-commander
+    display_name: BlackVault Remote Commander
+    uri: https://commander.liquiditylabsstudio.com/mcp
+    enabled: true
+    bundled: false
+    timeout: 60
+    available_tools:
+      - list_authorized_devices
+      - get_device_status
