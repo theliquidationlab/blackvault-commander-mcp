@@ -1,5 +1,7 @@
 # BlackVault Commander MCP
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/theliquidationlab-blackvault-commander-mcp-f4dya2?v=db37724559dc21269c9bd36260e1de0a)](https://m8ven.ai/mcp/theliquidationlab-blackvault-commander-mcp-f4dya2?s=readme)
+
 Official client integration documentation for the hosted BlackVault Commander service by Liquidity Labs Studio. This repository contains public configuration examples and usage guidance, not proprietary server source code.
 
 ## Connect
