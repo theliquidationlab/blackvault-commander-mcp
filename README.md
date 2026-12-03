@@ -10,6 +10,15 @@ Official client integration documentation for the hosted BlackVault Commander se
 3. Complete OAuth and grant only the access you need. Approve operations locally where required.
 4. Start with 'List my authorized devices' or 'Check device status'.
 
+## Client setup guides
+
+- [Continue](./CONTINUE.md): workspace configuration for Streamable HTTP.
+- [OpenCode](./OPENCODE.md): setup and authentication checks for the native client.
+- [Goose](./CONNECT.md): remote setup with read-only tools in the sample.
+- [Qwen Code preview](./QWEN.md): public Git installation tested on Windows; authenticated tool execution is not yet verified.
+
+These are installation paths, not claims of marketplace approval.
+
 ## Kiro and LM Studio
 
 [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=blackvault-commander&config=%7B%22url%22%3A%22https%3A%2F%2Fcommander.liquiditylabsstudio.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
