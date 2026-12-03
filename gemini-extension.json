@@ -1,1 +1,11 @@
-{ "name": "blackvault-commander", "version": "0.3.3", "description": "Use an enrolled Windows PC and verify approved changes with BlackVault Commander.", "mcpServers": {  "blackvault": {   "httpUrl": "https://commander.liquiditylabsstudio.com/mcp",   "timeout": 30000  } }}
+{
+    "name":  "blackvault-commander",
+    "version":  "0.3.3-preview.1",
+    "description":  "Preview: connect Gemini CLI to BlackVault Commander for authorized Windows device checks.",
+    "mcpServers":  {
+                       "blackvault":  {
+                                          "httpUrl":  "https://commander.liquiditylabsstudio.com/mcp",
+                                          "timeout":  30000
+                                      }
+                   }
+}
