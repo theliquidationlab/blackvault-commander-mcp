@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "blackvault-commander",
+  "version": "0.3.2",
+  "description": "See and manage enrolled Windows PCs, verify approved changes, and monitor Linux device health.",
+  "author": {
+    "name": "Liquidity Labs Studio"
+  },
+  "repository": "https://github.com/theliquidationlab/blackvault-commander-mcp",
+  "keywords": [
+    "windows",
+    "remote-desktop",
+    "device-health",
+    "mcp"
+  ]
+}

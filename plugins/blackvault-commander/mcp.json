@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "blackvault-commander": {
+      "type": "streamable-http",
+      "url": "https://commander.liquiditylabsstudio.com/mcp"
+    }
+  }
+}
