@@ -1,0 +1,25 @@
+{
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           }
+            },
+    "description":  "Preview OAuth connection to BlackVault Commander for authorized device status in DeepSeek Harness.",
+    "type":  "module",
+    "version":  "0.3.2-preview.1",
+    "files":  [
+                  "cordis.patch.yml",
+                  "DEEPSEEK.md"
+              ],
+    "engines":  {
+                    "dsh":  "0.2.3-alpha.3"
+                },
+    "name":  "dsh-blackvault-commander",
+    "private":  true,
+    "keywords":  [
+                     "dsh-plugin",
+                     "mcp",
+                     "windows",
+                     "device-status"
+                 ]
+}

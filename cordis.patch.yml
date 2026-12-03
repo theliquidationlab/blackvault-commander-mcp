@@ -1,0 +1,10 @@
+- insert:
+    - id: mcp-server-blackvault-commander
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: blackvault-commander
+        transport: streamable-http
+        url: https://commander.liquiditylabsstudio.com/mcp
+        oauth:
+          credentialKey: mcp-client/blackvault-commander
+          scope: blackvault:status blackvault:diagnostics
