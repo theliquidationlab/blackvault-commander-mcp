@@ -1,0 +1,28 @@
+name: Publish Commander Registry metadata 0.3.3
+on:
+  push:
+    branches:
+      - registry/mcpt-0.3.3-discovery
+    paths:
+      - .github/workflows/commander-registry-0.3.3.yml
+      - registry/commander-0.3.3/server.json
+permissions:
+  id-token: write
+jobs:
+  publish:
+    if: github.repository == 'theliquidationlab/blackvault-commander-mcp' && github.actor == 'theliquidationlab'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Validate and publish the existing Commander listing
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL --max-time 30 -o server.json "https://raw.githubusercontent.com/theliquidationlab/blackvault-commander-mcp/$GITHUB_SHA/registry/commander-0.3.3/server.json"
+          curl -fsSL --max-time 45 -o publisher.tar.gz https://github.com/modelcontextprotocol/registry/releases/download/v1.8.21/mcp-publisher_linux_amd64.tar.gz
+          echo 'ca2e5b24e8fc2718be4bb58ab086b39b7d60c79840c24b2057bc3f36d6ab2a59  publisher.tar.gz' | sha256sum --check --strict
+          tar xzf publisher.tar.gz mcp-publisher
+          jq -e '.name == "io.github.theliquidationlab/blackvault-commander" and .version == "0.3.3" and (.remotes | length == 1 and .[0].url == "https://commander.liquiditylabsstudio.com/mcp")' server.json
+          ./mcp-publisher validate
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

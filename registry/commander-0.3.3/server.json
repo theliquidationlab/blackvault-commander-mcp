@@ -1,0 +1,27 @@
+{
+    "$schema":  "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name":  "io.github.theliquidationlab/blackvault-commander",
+    "description":  "Remote desktop control, files, and terminal tools for AI assistants on paired Windows PCs.",
+    "title":  "BlackVault Remote Commander: Remote Desktop Control",
+    "repository":  {
+                       "url":  "https://github.com/theliquidationlab/blackvault-commander-mcp",
+                       "source":  "github"
+                   },
+    "version":  "0.3.3",
+    "websiteUrl":  "https://commander.liquiditylabsstudio.com",
+    "icons":  [
+                  {
+                      "src":  "https://raw.githubusercontent.com/theliquidationlab/marketplace/e70fca97393f95ac1332cec24d81ceb47699e9b9/registry/mcps/blackvault-commander/icon.png",
+                      "mimeType":  "image/png",
+                      "sizes":  [
+                                    "512x512"
+                                ]
+                  }
+              ],
+    "remotes":  [
+                    {
+                        "type":  "streamable-http",
+                        "url":  "https://commander.liquiditylabsstudio.com/mcp"
+                    }
+                ]
+}
