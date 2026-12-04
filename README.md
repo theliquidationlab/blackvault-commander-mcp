@@ -2,6 +2,8 @@
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/theliquidationlab-blackvault-commander-mcp-f4dya2?v=db37724559dc21269c9bd36260e1de0a)](https://m8ven.ai/mcp/theliquidationlab-blackvault-commander-mcp-f4dya2?s=readme)
 
+**Remote desktop control for paired Windows PCs.** Use a compatible AI client to check device status, see the Windows screen, take an approved action, and verify what changed. OAuth sign-in and device pairing are required.
+
 Official client integration documentation for the hosted BlackVault Commander service by Liquidity Labs Studio. This repository contains public configuration examples and usage guidance, not proprietary server source code.
 
 ## Connect
