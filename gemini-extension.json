@@ -1,12 +1,1 @@
-{
-  "name": "blackvault-commander",
-  "version": "0.3.2",
-  "description": "Owner-authorized remote Windows GUI inspection, controlled desktop actions, file operations and PC health through secure BlackVault Commander MCP.",
-  "mcpServers": {
-    "blackvault": {
-      "url": "https://commander.liquiditylabsstudio.com/mcp",
-      "type": "http",
-      "timeout": 30000
-    }
-  }
-}
+{ "name": "blackvault-commander", "version": "0.3.3", "description": "Use an enrolled Windows PC and verify approved changes with BlackVault Commander.", "mcpServers": {  "blackvault": {   "httpUrl": "https://commander.liquiditylabsstudio.com/mcp",   "timeout": 30000  } }}
