@@ -1,5 +1,9 @@
 # BlackVault Commander MCP
 
+**[Create a free account](https://commander.liquiditylabsstudio.com/signup?utm_source=github&utm_medium=referral&utm_campaign=setup_033) · [Sign in for the Windows agent](https://commander.liquiditylabsstudio.com/app) · [Download the AI setup kit 0.3.3](https://github.com/theliquidationlab/blackvault-commander-mcp/releases/download/setup-v0.3.3/BlackVault-Commander-Setup-Kit-0.3.3.zip)**
+
+Verify your email, then select **Connect a computer** in your dashboard to download the Windows agent. Confirm your computer’s fingerprint before pairing. The [setup kit and checksum](https://github.com/theliquidationlab/blackvault-commander-mcp/releases/tag/setup-v0.3.3) include client configuration examples and instructions only. Open `START-HERE.txt` and choose one client. [Read the connection guide](CONNECT.md).
+
 [![M8ven Score](https://m8ven.ai/badge/mcp/theliquidationlab-blackvault-commander-mcp-f4dya2?v=db37724559dc21269c9bd36260e1de0a)](https://m8ven.ai/mcp/theliquidationlab-blackvault-commander-mcp-f4dya2?s=readme)
 
 **Remote desktop control for paired Windows PCs.** Use a compatible AI client to check device status, see the Windows screen, take an approved action, and verify what changed. OAuth sign-in and device pairing are required.
