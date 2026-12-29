@@ -1,0 +1,1 @@
+{"name":"liquidity-labs-studio","metadata":{"version":"1.0.0","description":"Commander Windows health triage","pluginRoot":"."},"owner":{"name":"Liquidity Labs Studio"},"plugins":[{"name":"blackvault-commander","description":"Triage connectivity and resource pressure on an authorized Windows device.","version":"0.3.3","source":"./plugins/blackvault-commander"}]}
