@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "blackvault-commander",
+  "version": "0.3.3",
+  "description": "Triage an authorized Windows device with Commander. Separate access failures, stale heartbeats and resource pressure, then recommend one safe next check.",
+  "author": {"name":"Liquidity Labs Studio"},
+  "repository":"https://github.com/theliquidationlab/blackvault-commander-mcp",
+  "keywords":["windows","troubleshooting","device-health","mcp"]
+}
