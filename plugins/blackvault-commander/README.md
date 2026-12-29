@@ -6,10 +6,11 @@ Is an unavailable build machine offline, inaccessible to this account or reporti
 
 Use GitHub Copilot CLI with an eligible sign-in, a [Commander account](https://commander.liquiditylabsstudio.com/signup?plan=free) and a Windows PC already paired to that account with permission from its owner. This workflow is specific to the CLI. It does not configure VS Code or GitHub cloud agents.
 
-From the repository root, inspect this directory and run the following in a clean profile. If commander-health already exists, inspect its origin and permissions before continuing. Do not overwrite another connection.
+Use a trusted checkout pinned to a reviewed commit. The CLI loads this marketplace directly from disk, so later edits will affect subsequent sessions. If liquidity-labs-studio is already registered, inspect its source first and do not replace it. From the repository root, inspect this directory and run the following in a clean profile. If commander-health already exists, inspect its origin and permissions before continuing. Do not overwrite another connection.
 
 ```sh
-copilot plugin install ./plugins/blackvault-commander
+copilot plugin marketplace add .
+copilot plugin install blackvault-commander@liquidity-labs-studio
 copilot plugin list
 copilot mcp add --transport http --tools list_authorized_devices,get_device_status,run_powershell_diagnostics commander-health https://commander.liquiditylabsstudio.com/mcp
 copilot mcp list
@@ -27,6 +28,6 @@ Replace Build PC with your own dashboard alias. If two devices share it, provide
 
 ## Remove
 
-Revoke this connection in Commander, remove the dedicated server with `copilot mcp remove commander-health` and run `copilot plugin uninstall blackvault-commander`. Verify with both list commands. Removing local files alone does not revoke a server grant.
+Revoke this connection in Commander, remove the dedicated server with `copilot mcp remove commander-health` and run `copilot plugin uninstall blackvault-commander@liquidity-labs-studio`, then `copilot plugin marketplace remove liquidity-labs-studio` only if you added that marketplace for this setup and no other plugin uses it. Verify with both list commands. Removing local files alone does not revoke a server grant.
 
 [Copilot CLI plugins](https://docs.github.com/copilot/concepts/agents/copilot-cli/about-cli-plugins) · [Commander MCP guide](https://commander.liquiditylabsstudio.com/docs/mcp)
