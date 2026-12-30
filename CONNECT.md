@@ -2,6 +2,14 @@
 
 BlackVault Remote Commander connects an AI client to computers you have enrolled and authorized. On Windows, check device status, inspect a screen with permission, or verify an approved change. Linux devices support health monitoring, not desktop control.
 
+## Connect through the published ChatGPT app
+
+Follow the [phone and Windows setup guide](https://commander.liquiditylabsstudio.com/how-it-works) to verify your account and pair your PC. The Windows installer is self-signed. Stop if Windows cannot verify the publisher or shows a trust warning. Keep security protections on.
+
+Once paired, [open BlackVault Remote Commander in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b073fae84148191ada8e700937d790a). Connect the same account if prompted, review the requested permissions and ask “Which of my enrolled Windows PCs are online?” You can check status without requesting screen access.
+
+For manual MCP setup in other compatible clients, continue below.
+
 ## Discover the connector
 
 - [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.theliquidationlab%2Fblackvault-commander/versions/0.3.3)

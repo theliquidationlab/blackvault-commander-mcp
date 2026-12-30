@@ -1,5 +1,11 @@
 # BlackVault Commander MCP
 
+**Using ChatGPT?**
+
+Follow the [phone and Windows setup guide](https://commander.liquiditylabsstudio.com/how-it-works) to verify your account and pair your PC. The Windows installer is self-signed. Stop if Windows cannot verify the publisher or shows a trust warning. Keep security protections on.
+
+Once paired, [open BlackVault Remote Commander in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b073fae84148191ada8e700937d790a). Connect the same account if prompted, review the requested permissions and ask “Which of my enrolled Windows PCs are online?” You can check status without requesting screen access.
+
 **[Create a free account](https://commander.liquiditylabsstudio.com/signup?utm_source=github&utm_medium=referral&utm_campaign=setup_033) · [Sign in for the Windows agent](https://commander.liquiditylabsstudio.com/app) · [Download the AI setup kit 0.3.3](https://github.com/theliquidationlab/blackvault-commander-mcp/releases/download/setup-v0.3.3/BlackVault-Commander-Setup-Kit-0.3.3.zip)**
 
 Verify your email, then select **Connect a computer** in your dashboard to download the Windows agent. Confirm your computer’s fingerprint before pairing. The [setup kit and checksum](https://github.com/theliquidationlab/blackvault-commander-mcp/releases/tag/setup-v0.3.3) include client configuration examples and instructions only. Open `START-HERE.txt` and choose one client. [Read the connection guide](CONNECT.md).
